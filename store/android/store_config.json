@@ -1,0 +1,18 @@
+{
+  "app_name": "Datora",
+  "tagline": "Age, dates & birthday countdown",
+  "icon": "assets/icon/icon.png",
+  "colors": {
+    "top": "#FF8A5B",
+    "bottom": "#B2457E",
+    "accent": "#FFB547",
+    "text": "#FFFFFF"
+  },
+  "phone_captions": {
+    "01_age": "Your exact age,\nto the day",
+    "02_countdown": "Count down to\nyour birthday",
+    "03_stats": "Fun stats about\nyour life",
+    "04_difference": "Days between\nany two dates",
+    "05_breakdown": "Working days\nand more"
+  }
+}

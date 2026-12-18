@@ -1,0 +1,17 @@
+{
+  "app_name": "Datora",
+  "package_name": "com.datora.app",
+  "category": "Tools",
+  "tags": [
+    "Calculator",
+    "Calendar",
+    "Productivity"
+  ],
+  "contact_email": "abdullahbus234@gmail.com",
+  "privacy_policy_url": "https://github.com/huzaifak08/datora/blob/main/docs/privacy-policy.md",
+  "service_account_email": "datora@reflecting-ivy-485112-k0.iam.gserviceaccount.com",
+  "release_track": "Internal testing",
+  "short_description": "Exact age, birthday countdown and days between dates. Offline, no ads.",
+  "full_description": "Datora works out your exact age, counts down to your next birthday and measures the time between any two dates, all in one clean, colourful app.\n\nAge calculator\n• Your exact age in years, months and days\n• Check your age on any date, past or future, not just today\n• See which day of the week you were born on\n• Find your zodiac sign\n\nBirthday countdown\n• A live countdown to your next birthday in days, hours, minutes and seconds\n• See how far through your birthday year you are\n• Find out which weekday your next birthday falls on\n• A little celebration on the big day itself\n\nDate difference\n• The exact years, months and days between any two dates\n• Total days, weeks and days, months and hours\n• Working days (Monday to Friday) between the dates\n• Include the end date with one tap, or swap the dates around\n\nFun stats\n• How many months, weeks, days, hours and minutes you've been alive\n• Tap any number to copy it\n\nSimple and private\n• Light and dark themes that follow your phone's setting\n• Works on phones, tablets and foldables\n• Works completely offline: no account, no ads, no permissions\n• Nothing you enter leaves your device\n\nEvery day counts. Count them with Datora.",
+  "release_notes": "First release of Datora: exact age calculator, live birthday countdown, date difference with working days, and fun stats. Works offline with light and dark themes."
+}
