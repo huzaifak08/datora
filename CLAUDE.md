@@ -93,3 +93,27 @@ first-ever upload of a new app.
   would reject every update.
 - Edit `.github/workflows/android-release.yml` or `tool/release/` unless the user asks.
 <!-- flutter-play-release:cloud:end -->
+
+<!-- digital-munshi:start -->
+## Digital Munshi (closed testing releases)
+
+Datora is tracked as a project in Digital Munshi, through the "Digital Munshi"
+connector. It allows at most 3 closed testing releases: the 1st is the main one,
+the 2nd and 3rd are updates.
+
+- **Find the project** with `get_project` and the package name `com.datora.app`. If none
+  or several match, ask the user. Never pick one yourself.
+- **First release:** when the user says it was submitted and gives the testing
+  day, record both in one call: `record_release` with number 1 and `testingDay`.
+- **Before a closed testing upload** (`[play: release <version> alpha]`, or a promote
+  to `alpha`), check the project: how many of the 3 releases are used, and which
+  testing day the next one is planned for. If it would be earlier than planned, or
+  all 3 are used, ask the user before you push the command.
+- **After it succeeds**, record that release with its version name and versionCode.
+  It succeeded only when `STATUS.md` on `ci-status` shows, for your commit,
+  `outcome: success` and the Google Play upload to track `alpha`. Never record it
+  before that, or when it failed, was a draft, or went to another track.
+- If a planned release has `askOwnerForDay`, ask the user which testing day to use.
+- Always tell the user what you changed in Digital Munshi. If the connector can't
+  be reached, say that nothing was recorded.
+<!-- digital-munshi:end -->
