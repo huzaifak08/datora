@@ -17,6 +17,7 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^6.0.0
   flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
 
 flutter:
   uses-material-design: true
@@ -42,3 +43,20 @@ flutter_launcher_icons:
   min_sdk_android: 21
   adaptive_icon_background: "#F2637E"
   adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+
+# Launch screen. Regenerate with: dart run flutter_native_splash:create
+# Colours match the app's scaffold background (AppTheme surface) so the
+# hand-over to the first frame doesn't flash.
+flutter_native_splash:
+  color: "#FFF8F7"
+  color_dark: "#1A1113"
+  image: assets/icon/icon_foreground.png
+  image_dark: assets/icon/icon_foreground.png
+  android_12:
+    image: assets/icon/icon_foreground.png
+    image_dark: assets/icon/icon_foreground.png
+    icon_background_color: "#F2637E"
+    icon_background_color_dark: "#F2637E"
+    color: "#FFF8F7"
+    color_dark: "#1A1113"
+  web: false
